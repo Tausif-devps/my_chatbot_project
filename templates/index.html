@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GHRCEMJ - Admission Enquiry</title>
+<!-- Add this inside the <body>, before your .wrap div -->
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <body>
+  
+<!--<img src="static\image\mychatbot.jfif"   alt="Background" class="bg-image">
+  -->
+<img src="{{ url_for('static', filename='image/mychatbot.jfif') }}" class="bg-image" alt="Background">
+
+
+<div class="wrap">
+    <!-- Your card/chat content here -->
+  </div>
+ 
+
+  <div class="wrap">
+    
+    <div class="card">
+     
+      <header>
+        <h1>GHRCEMJ</h1>
+        <p class="subtitle">Fill your details to start — we'll save your chat history.</p>
+      </header>
+
+      <section id="signup">
+        <input id="name" type="text" placeholder="Your name" required>
+        <input id="email" type="email" placeholder="Your email" required>
+        <button id="startBtn">Start Chat</button>
+        <p id="signup-msg" class="error"></p>
+      </section>
+
+      <section id="chat" class="hidden">
+        <div id="chat-box" class="chat-box"></div>
+        <form id="chat-form">
+          <input id="user-input" type="text" placeholder="Ask about courses, fees, admissions..." autocomplete="off">
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
